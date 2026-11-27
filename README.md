@@ -11,7 +11,9 @@
 <!-- stats:begin -->
 | Linguagem mais usada | Média de commits por dia |
 | :--- | :--- |
-| Aguardando primeira atualização | Aguardando primeira atualização |
+| **Sem código público suficiente** | **0,00** · 0 commits em 30 dias |
+
+Período dos commits: 28/10/2026 a 26/11/2026 (UTC).
 <!-- stats:end -->
 
 <details>
