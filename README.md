@@ -6,22 +6,10 @@
 
 </div>
 
-### Atividade no GitHub
+### Projetos privados em andamento
 
-<!-- stats:begin -->
-| Linguagem mais usada | Média de commits por dia |
-| :--- | :--- |
-| **Sem código público suficiente** | **0,00** · 0 commits em 30 dias |
-
-Período dos commits: 28/10/2026 a 26/11/2026 (UTC).
-<!-- stats:end -->
-
-<details>
-<summary>Como os números são calculados</summary>
-
-A linguagem principal é a que soma mais bytes de código nos meus repositórios públicos originais. A média divide os commits reconhecidos pelo GitHub em repositórios públicos pelos últimos 30 dias completos (UTC), incluindo os dias sem commits. Este repositório de perfil fica fora do cálculo.
-
-</details>
+- Um assistente de diagramação de quadrinhos no Photoshop, com ajuste de texto ao formato dos balões.
+- Uma plataforma de leitura com catálogo e recursos para a comunidade.
 
 <details>
 <summary>🎁 Abrir o presente</summary>
