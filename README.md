@@ -3,7 +3,7 @@
 
   <h1>ZtHLs</h1>
 
-  BUILD IN PUBLIC ACCONT ;)
+  BUILD IN PUBLIC ACCOUNT ;)
 
   <p><a href="https://github.com/ZtHLs?tab=repositories"><strong>Repositórios</strong></a> · <a href="https://github.com/ZtHLs?tab=stars"><strong>Favoritos</strong></a></p>
 </div>
