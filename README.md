@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner-dark.png" alt="Máscara de porcelana sob um capuz escuro, iluminada em vermelho." width="832">
+  <img src="assets/natal-pixel.png" alt="Boas festas, @ZtHLs. Uma árvore de Natal pixelada com enfeites, presentes e neve." width="832">
 
   <h1>ZtHLs</h1>
 
