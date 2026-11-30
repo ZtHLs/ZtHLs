@@ -3,7 +3,7 @@
 
   <h1>ZtHLs</h1>
 
-  <p>Desenvolvimento de extensões de navegador e ferramentas para automatizar fluxos de trabalho.</p>
+  BUILD IN PUBLIC ACCONT ;)
 
   <p><a href="https://github.com/ZtHLs?tab=repositories"><strong>Repositórios</strong></a> · <a href="https://github.com/ZtHLs?tab=stars"><strong>Favoritos</strong></a></p>
 </div>
